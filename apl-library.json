@@ -1,0 +1,20 @@
+{
+  "name": "qiskit_algorithms",
+  "package": "qiskit-algorithms",
+  "version": "1.0.0",
+  "title": "مكتبة qiskit_algorithms — مكتبة qiskit_algorithms للغة APL للغة APL",
+  "description": "مكتبة qiskit_algorithms للغة APL. كلمات عربية للغة APL تلف حزمة qiskit_algorithms.",
+  "entry": "qiskit_algorithms_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qiskit-algorithms"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qiskit_algorithms"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qiskit_algorithms"
+}
