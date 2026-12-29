@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة qiskit_algorithms للغة APL
 
 مكتبة qiskit_algorithms للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `qiskit_algorithms`.
